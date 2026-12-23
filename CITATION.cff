@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Code for: In-Context Learning With Tabular Foundation Models for ICU Mortality Prediction: Multicenter and External Evaluation"
+type: software
+license: MIT
+authors:
+  - family-names: Baesler
+    given-names: Felipe
+    affiliation: "Universidad San Sebastián"
+  - family-names: Cornejo
+    given-names: Oscar
+    affiliation: "Universidad de las Américas"
+  - family-names: Carrasco
+    given-names: Rudy
+    affiliation: "Universidad San Sebastián"
+  - family-names: Forcael
+    given-names: Eric
+    affiliation: "Universidad San Sebastián"
+keywords:
+  - tabular foundation models
+  - in-context learning
+  - TabPFN
+  - TabICL
+  - ICU mortality prediction
+  - eICU-CRD
+  - MIMIC-IV
+preferred-citation:
+  type: article
+  title: "In-Context Learning With Tabular Foundation Models for ICU Mortality Prediction: Multicenter and External Evaluation"
+  authors:
+    - family-names: Baesler
+      given-names: Felipe
+    - family-names: Cornejo
+      given-names: Oscar
+    - family-names: Carrasco
+      given-names: Rudy
+    - family-names: Forcael
+      given-names: Eric
+  journal: "IEEE Access"
+  year: 2026
+  notes: "Submitted"

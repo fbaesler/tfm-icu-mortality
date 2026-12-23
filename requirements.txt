@@ -1,0 +1,16 @@
+# Versions used in the article (Google Colab, Python 3, NVIDIA L4 GPU)
+tabpfn==10.3.0          # with TabPFN-3.5 weights
+tabicl==2.2.1           # default TabICLv2 classifier checkpoint (February 2026)
+xgboost==3.4.1
+lightgbm==4.6.0
+optuna==5.1.0
+scikit-learn==1.6.1
+torch==2.14.1
+statsmodels
+scipy
+numpy
+pandas
+matplotlib
+# MIMIC-IV extraction through BigQuery
+google-cloud-bigquery
+db-dtypes
