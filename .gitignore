@@ -1,0 +1,17 @@
+# Never commit data, predictions or model weights (PhysioNet data use agreement)
+*.csv
+*.csv.gz
+*.parquet
+*.pkl
+*.pt
+*.zip
+privado/
+predicciones/
+curvas/
+ajuste/
+eicu-full/
+mimic-full/
+eicu-resultados/
+.ipynb_checkpoints/
+__pycache__/
+
